@@ -1,0 +1,12 @@
+{
+  "name": "bench",
+  "version": "0.1.0-dev",
+  "description": "Job kits for Claude Code: see every skill, plugin and MCP server you have, and load only what a job needs.",
+  "private": true,
+  "type": "module",
+  "bin": { "bench": "bin/bench.mjs" },
+  "engines": { "node": ">=20" },
+  "files": ["bin", "src", "skill", "README.md"],
+  "scripts": { "test": "node --test test/" },
+  "license": "MIT"
+}

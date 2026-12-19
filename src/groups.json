@@ -1,0 +1,15 @@
+{
+  "_note": "Starter groups for `bench kits init`. Each skill goes to the FIRST group with a keyword in its name or description (whole words; a plain -s plural is ok; a trailing * matches any ending). Skills that match no group go to core (always on). These are only a starting point: edit ~/.bench/kits.json afterwards.",
+  "groups": [
+    { "id": "video",   "label": "Video and film",     "keywords": ["video", "film", "motion graphic", "animation", "footage", "storyboard", "cinematic", "remotion", "hyperframes", "youtube", "reel", "trailer"] },
+    { "id": "images",  "label": "Images and photos",  "keywords": ["image", "photo", "picture", "thumbnail", "illustration", "midjourney", "flux", "upscale"] },
+    { "id": "audio",   "label": "Audio and music",    "keywords": ["audio", "music", "song", "voice", "speech", "podcast", "sound effect"] },
+    { "id": "3d",      "label": "3D",                 "keywords": ["three.js", "threejs", "3d", "blender", "webgl", "shader"] },
+    { "id": "games",   "label": "Games",              "keywords": ["game", "mod", "modding", "unity", "godot", "unreal"] },
+    { "id": "website", "label": "Websites and UI",    "keywords": ["website", "landing page", "frontend", "front-end", "ui", "ux", "css", "tailwind", "react", "design system", "web page", "web app"] },
+    { "id": "office",  "label": "Docs and office",    "keywords": ["docx", "pptx", "xlsx", "pdf", "spreadsheet", "slides", "presentation", "word document"] },
+    { "id": "data",    "label": "Data and analysis",  "keywords": ["data", "sql", "dashboard", "chart", "analytics", "statistic"] },
+    { "id": "selling", "label": "Marketing and SEO",  "keywords": ["seo", "marketing", "ad", "ads", "campaign", "copywriting", "sales", "e-commerce", "ecommerce", "listing"] },
+    { "id": "security","label": "Security and reverse engineering", "keywords": ["security", "reverse engineer*", "reverse-engineer*", "decompile", "exploit", "pentest", "vulnerab*"] }
+  ]
+}
